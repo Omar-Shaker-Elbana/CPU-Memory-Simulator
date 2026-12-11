@@ -12,6 +12,7 @@
 enum { A_FCFS, A_SJF, A_SRT, A_PRIO, A_PPRIO, A_RR };
 enum { L_NONE = -1, L_RESIDENT = 0, L_HOLE = 1, L_VICTIM = 2 };
 
+//Defining a datastructure
 typedef struct {
     char pid[32];
     int arrival, burst, prio, mem;
